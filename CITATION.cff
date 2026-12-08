@@ -1,9 +1,11 @@
-cff-version: 1.2.0
+cff-version: 1.0.0
 message: "If you use this code in your research, please cite it."
+title: "Python-PELDOR-DEER-analysis-and-plotting"
 authors:
   - family-names: "Chubarov"
     given-names: "Alexey"
 title: "Python-PELDOR-DEER-analysis-and-plotting"
+doi:
 version: 1.0.0
 date-released: 2026-11-19
 url: "https://github.com/chubarov-lab/Python-PELDOR-DEER-analysis-and-plotting"
