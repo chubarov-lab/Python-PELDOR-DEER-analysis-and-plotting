@@ -10,7 +10,7 @@ NumPy, SciPy, Matplotlib, Pandas
 Additional dependencies may be required for specific scripts. See the corresponding Python files for details.
 
 **Input Data** 
-The scripts are designed to work with experimental PELDOR/DEER data or files from various analysis softwares.
+The scripts are designed to work with experimental PELDOR/DEER data or files from various analysis software.
 
 **Repository Contents**
 
